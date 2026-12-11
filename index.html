@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Deploy</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Sarabun", "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: #f8fafc;
+    }
+    .card {
+      text-align: center;
+      padding: 48px 40px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.08);
+      max-width: 480px;
+    }
+    h1 { margin: 0 0 12px; font-size: 2rem; }
+    p  { margin: 8px 0; color: #cbd5e1; }
+    #time { margin-top: 20px; font-size: 1.1rem; color: #93c5fd; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🚀 Deploy สำเร็จ</h1>
+    <p>เว็บไซต์นี้ถูกนำขึ้นใช้งานผ่าน GitHub Pages</p>
+    <p>ผู้พัฒนา: Theeradon</p>
+    <div id="time"></div>
+  </div>
+  <script>
+    function tick() {
+      document.getElementById("time").textContent =
+        "เวลาปัจจุบัน: " + new Date().toLocaleTimeString("th-TH");
+    }
+    tick();
+    setInterval(tick, 1000);
+  </script>
+</body>
+</html>
